@@ -51,7 +51,7 @@ outputs/
 docs/
 ├── methodology_summary.md
 └── data_sources.md
-
+```
 
 
 ## 1. Execution Order
@@ -176,21 +176,6 @@ The following open or supporting files were used in the replication workflow:
 - geopy 2.4.1
 - Microsoft Excel
 - Google Maps
-
-
-## 5. Folder Structure
-
-```text
-STATA/
-├── aineiston_alkukasittely.do
-├── aineistojen_yhdistely.do
-├── analyysit.do
-└── liitteet.do
-
-Python/
-├── etaisyyksien_maaritys.py
-└── karttakuvat.py
-
 
 
 
