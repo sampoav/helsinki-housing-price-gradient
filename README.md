@@ -1,9 +1,9 @@
 
-# Helsinki Housing Price Gradient During COVID-19
+# Urban price premium in the Helsinki commuting zone during the COVID-19 pandemic
 
 This repository contains selected replication code, documentation, and visual outputs from my MSc Economics thesis at Aalto University School of Business.
 
-The project analyzes how the housing price gradient — the relationship between housing prices and distance from Helsinki city centre — evolved before, during, and after the COVID-19 pandemic in the Helsinki commuting zone.
+The project evaluates how the housing price gradient, describing the relationship between housing prices and distance from the city centre, evolved in the Helsinki commuting zone during 2018–2023, with particular emphasis on the outbreak of the COVID-19 pandemic. 
 
 The analysis combines transaction-level housing data, econometric modeling, spatial analysis, and data visualization.
 
